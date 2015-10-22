@@ -1,11 +1,16 @@
 # Tools for various languages #
-This page collects tools to be verified and used to support multiple languages for Corpkit.
+This page collects tools to be verified and used to support multiple languages for *corpkit*.
 
-## Tokenization tools ##
-Both NLTK and CoreNLP should work well with any European language, though that should be verified separately.
+## Tokenisation tools ##
+
+Both NLTK and CoreNLP should work well with any European language for tokenisation, though that should be verified separately.
+
 
 ## Stemming ##
-NLTK claims Snowball-like tokenizer for multiple languages.
+
+
+
+NLTK claims Snowball-like tokeniser for multiple languages. 
 
 ## Morphological parsers ##
 That kind of tools is less available as it requires more work from developers. Here is a list of tools that we can trust, at least a little bit.
