@@ -9,8 +9,9 @@ NLTK claims Snowball-like tokenizer for multiple languages.
 
 ## Morphological parsers ##
 That kind of tools is less available as it requires more work from developers. Here is a list of tools that we can trust, at least a little bit.
+
 | Language | Type | Tool | Status |
 |----|----|-----|-----|
-| English | Stanford coreNLP | Stanford CoreNLP | Implemented |
+| English | Stanford CoreNLP | Stanford CoreNLP | Implemented |
 | Estonian | NLTK-compatible | [estNLTK](http://tpetmanson.github.io/estnltk/index.html) | Not started |
 | Russian | Custom | [pyMorphy](https://github.com/kmike/pymorphy2) | Not started |
