@@ -29,7 +29,7 @@ NLTK contains Snowball-like tokenisers for many European languages:
 
 Lemmatisation is generally preferable to stemming, but it requires POS tagging, which is not currently possible for every language.
 
-## POS taggers **
+## POS taggers ##
 
 CoreNLP has POS taggers for English, Arabic, Chinese, French, German, and Spanish.
 
@@ -48,7 +48,7 @@ Even if no lemmatiser is currently available, it isn't too hard to write a lemma
 Morphology analysis tools contain stemmers, lemmatisers and POS taggers, among other things.
 
 | Language | Type | Tool | Status | Comments | 
-|----|----|-----|-----|
+|----|----|-----|-----|---|
 | Estonian | NLTK-compatible | [estNLTK](http://tpetmanson.github.io/estnltk/index.html) | Not started | |
 | Russian | Custom | [pyMorphy](https://github.com/kmike/pymorphy2) | Not started | | 
 
@@ -57,7 +57,7 @@ Morphology analysis tools contain stemmers, lemmatisers and POS taggers, among o
 Only a few languages have high-quality syntactic parsers available. Below is a (work in progress) list of currently available parsers a
 
 | Language | Grammar(s) | Tool | Status | Comments | 
-|----|----|-----|-----|
+|----|----|-----|-----|---|
 | English | Dependency, constituency | Stanford CoreNLP | Implemented | Full support | 
 | Chinese | Dependency, constituency | Stanford CoreNLP | Not started | Needs available custom models | 
 | Spanish | Dependency, constituency | Stanford CoreNLP | Not started | Needs available custom models | 
