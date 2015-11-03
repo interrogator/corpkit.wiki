@@ -6,7 +6,9 @@ This page collects tools to be verified and used to support multiple languages f
 
 Both NLTK and CoreNLP should work well with any European language for tokenisation. That said, language-specific tools are preferable when available and easy to implement.
 
-NLTK's tokenisers are already shipped with *corpkit*, so language-specific tokenising should be easy enough to implement.
+NLTK's tokenisers are already shipped with *corpkit*, so language-specific tokenising for many languages should be easy enough to implement.
+
+Japanese tokenisation looks doable via [tinysegmenter](https://github.com/SamuraiT/tinysegmenter).
 
 ## Stemmers ##
 
